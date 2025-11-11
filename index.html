@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>ATM Interface</title>
+    <style>
+        body {
+            font-family: 'Courier New', Courier, monospace;
+            background-color: #333;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+        .atm-container {
+            width: 380px;
+            background-color: #c0c0c0; /* Silver color */
+            border: 4px solid #555;
+            border-radius: 10px;
+            padding: 20px;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.4), inset 0 0 15px rgba(0,0,0,0.3);
+        }
+        .atm-screen {
+            background-color: #2a3a78; /* Dark blue screen */
+            color: #00ff00; /* Bright green text */
+            padding: 25px;
+            border-radius: 8px;
+            border: 3px inset #1a2456;
+            text-align: center;
+            margin-bottom: 25px;
+        }
+        #balanceDisplay {
+            font-size: 28px;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+        #message {
+            font-size: 16px;
+            min-height: 20px;
+            font-weight: bold;
+        }
+        .atm-interface {
+            background-color: #a9a9a9;
+            padding: 20px;
+            border-radius: 8px;
+        }
+        label {
+            display: block;
+            text-align: center;
+            margin-bottom: 10px;
+            font-weight: bold;
+            color: #333;
+        }
+        input[type="number"] {
+            width: 100%;
+            padding: 12px;
+            font-size: 20px;
+            text-align: center;
+            border: 2px solid #555;
+            border-radius: 5px;
+            box-sizing: border-box;
+            margin-bottom: 20px;
+        }
+        .button-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 15px;
+        }
+        button {
+            padding: 15px;
+            font-size: 18px;
+            font-weight: bold;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: transform 0.1s;
+        }
+        button:active {
+            transform: scale(0.95);
+        }
+        #depositBtn {
+            background-color: #28a745; /* Green */
+        }
+        #withdrawBtn {
+            background-color: #dc3545; /* Red */
+        }
+    </style>
+</head>
+<body>
+
+    <div class="atm-container">
+        <div class="atm-screen">
+            <div id="balanceDisplay">Balance: $1000.00</div>
+            <div id="message">Welcome!</div>
+        </div>
+        <div class="atm-interface">
+            <label for="amountInput">Enter Amount</label>
+            <input type="number" id="amountInput" placeholder="e.g., 50">
+            <div class="button-grid">
+                <button id="depositBtn">Deposit</button>
+                <button id="withdrawBtn">Withdraw</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- The script that controls the ATM logic -->
+    <script src="script.js"></script>
+
+</body>
+</html>
